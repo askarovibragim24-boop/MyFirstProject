@@ -69,3 +69,19 @@ footer {
   justify-content: space-between;
   padding: 20px;
 }
+.burger {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .burger {
+    display: block;
+  }
+
+  nav {
+    display: none;
+  }
+}
+nav.open {
+  display: block;
+}
